@@ -1,0 +1,17 @@
+body {
+    background: #222;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#gameContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#gameCanvas {
+    background: #333;
+    border: 2px solid #fff;
+}
